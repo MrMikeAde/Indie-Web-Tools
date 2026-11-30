@@ -35,6 +35,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 
 ## 🎨 Design & UI Tools
 
+* [Doodle to Art](https://doodletoart.site/) – One free illustration per signed-in account. Turn a rough layout sketch into artwork for a landing page. Further images use prepaid credits.
 * [Figma](https://figma.com) – Industry-standard collaborative design tool.
 * [Tailwind UI](https://tailwindui.com) – Prebuilt Tailwind CSS components.
 * [Shaper](https://shaper.design) – Drag-and-drop landing page builder.
