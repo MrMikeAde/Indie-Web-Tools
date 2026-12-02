@@ -80,6 +80,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 * [Product Hunt](https://producthunt.com) – Discover and launch new products.
 * [Indie Hackers](https://indiehackers.com) – Learn from other indie makers.
 * [Betalist](https://betalist.com) – Get early users for your startup.
+* [BotsTest](https://botstest.com/) – Find and [submit robotics and embodied AI tools](https://botstest.com/submit/) through a free, reviewed Community listing.
 * [Launchpedia](https://launchpedia.co) – Curated launch playbooks and tools.
 
 ## 👥 Communities
