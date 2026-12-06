@@ -39,6 +39,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 * [Tailwind UI](https://tailwindui.com) – Prebuilt Tailwind CSS components.
 * [Shaper](https://shaper.design) – Drag-and-drop landing page builder.
 * [Heroicons](https://heroicons.com) – Beautiful MIT-licensed SVG icons.
+* [MyWiFiQR](https://mywifiqr.com) – Free browser-based static QR code generator with PNG and SVG export.
 
 ## 📋 Form & Survey Tools
 
@@ -81,6 +82,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 * [Indie Hackers](https://indiehackers.com) – Learn from other indie makers.
 * [Betalist](https://betalist.com) – Get early users for your startup.
 * [Launchpedia](https://launchpedia.co) – Curated launch playbooks and tools.
+* [SaaSToolIndex](https://saastoolindex.com/) – Independent SaaS and AI tool comparison index with dated official-source checks.
 
 ## 👥 Communities
 
