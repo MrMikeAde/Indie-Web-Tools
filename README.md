@@ -36,6 +36,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 ## 🎨 Design & UI Tools
 
 * [Figma](https://figma.com) – Industry-standard collaborative design tool.
+* [FrameSprite](https://www.framesprite.com/) – 2D game sprite sheet generator with free browser-based slicer, packer, and tilemap builder.
 * [Tailwind UI](https://tailwindui.com) – Prebuilt Tailwind CSS components.
 * [Shaper](https://shaper.design) – Drag-and-drop landing page builder.
 * [Heroicons](https://heroicons.com) – Beautiful MIT-licensed SVG icons.
