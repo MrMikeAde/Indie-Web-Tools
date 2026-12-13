@@ -50,6 +50,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 ## 📊 Analytics & Feedback
 
 * [Plausible](https://plausible.io) – Lightweight, privacy-first web analytics.
+* [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) – Hosted cookieless website analytics with custom events and a free tier.
 * [Umami](https://umami.is) – Self-hosted Google Analytics alternative.
 * [Hotjar](https://hotjar.com) – Heatmaps, session recordings, user feedback.
 * [Fider](https://fider.io) – Collect and prioritize user feedback.
