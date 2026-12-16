@@ -72,6 +72,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 
 * [ConvertKit](https://convertkit.com) – Email marketing for creators.
 * [Beehiiv](https://beehiiv.com) – Newsletter platform with growth tools.
+* [FairValid](https://fairvalid.com) – Check supplied newsletter email lists before sending, with uncertain outcomes kept explicit.
 * [Substack](https://substack.com) – Publish and monetize newsletters.
 * [Buttondown](https://buttondown.email) – Lightweight email tool for developers.
 
