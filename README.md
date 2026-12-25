@@ -37,6 +37,7 @@ A curated list of tools, platforms, and resources for indie makers, solo develop
 
 * [Figma](https://figma.com) – Industry-standard collaborative design tool.
 * [Tailwind UI](https://tailwindui.com) – Prebuilt Tailwind CSS components.
+* [Prism](https://thamaraiselvans2005.github.io/prism/) – Preview translated checkout labels at different widths and text sizes.
 * [Shaper](https://shaper.design) – Drag-and-drop landing page builder.
 * [Heroicons](https://heroicons.com) – Beautiful MIT-licensed SVG icons.
 
